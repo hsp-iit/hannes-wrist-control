@@ -1,0 +1,14 @@
+# Pinned versions from Python/libs/visual-servoing/requirements.txt (headless OpenCV instead of opencv-python)
+numpy==1.26.4
+roboticstoolbox-python==1.1.1
+# roboticstoolbox 1.1.1 breaks with spatialgeometry >= 1.2 (2026): SceneNode "multiple values for scene_children"
+spatialgeometry==1.1.0
+spatialmath-python==1.1.14
+swift-sim==1.1.0
+opencv-python-headless==4.10.0.84
+pytransform3d==3.14.2
+pyyaml==6.0.2
+pillow==9.5.0
+# bop_toolkit: last commit before the renderer moved to bop_toolkit_lib.rendering (Oct 2025);
+# the visual-servoing code imports "from bop_toolkit_lib import renderer"
+bop_toolkit_lib @ git+https://github.com/thodan/bop_toolkit@4448d7a
